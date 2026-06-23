@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #c758e9, #a882af, #9ada87, #28db97);
+    color: black;
+    text-align: center;
+}
+
+header {
+    padding: 30px;
+    background: linear-gradient(to right, #f7cad0, #91c9ff, #47c591);
+    color: black;
+}
+
+h1 {
+    color: black;
+}
+
+.subtitulo {
+    color: black;
+    font-size: 18px;
+}
+
+.tarjeta {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 15px;
+    color: black;
+}
+
+h2 {
+    color: black;
+    text-align: left;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: justify;
+    color: black;
+}
+
+img {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin: 15px;
+}
+
+a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+button {
+    background: linear-gradient(to right, #74c0fc, #7b2cbf);
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(to right, #9d4edd, #91c9ff);
+}
+
+footer {
+    padding: 15px;
+    background: linear-gradient(to right, #f7cad0, #74c0fc, #9d4edd);
+    color: black;
+}
